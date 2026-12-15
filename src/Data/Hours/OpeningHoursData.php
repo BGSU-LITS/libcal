@@ -6,6 +6,7 @@ namespace Lits\LibCal\Data\Hours;
 
 use Lits\LibCal\Data;
 
+/** @api */
 class OpeningHoursData extends Data
 {
     public ?string $from = null;

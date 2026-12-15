@@ -6,6 +6,7 @@ namespace Lits\LibCal\Data\Hours;
 
 use Lits\LibCal\Data;
 
+/** @api */
 class DateData extends Data
 {
     public ?string $status = null;

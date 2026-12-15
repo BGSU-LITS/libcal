@@ -9,7 +9,11 @@ use Lits\LibCal\Client;
 use Lits\LibCal\Data\Hours\HoursData;
 use Lits\LibCal\Exception\ActionException;
 
-/** Action to get opening hours for a location. */
+/**
+ * Action to get opening hours for a location.
+ *
+ * @api
+ */
 class HoursAction extends Action
 {
     use TraitIdMultiple;

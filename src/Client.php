@@ -363,8 +363,6 @@ final class Client
      *
      * @return TokenData Access Token data from LibCal API.
      * @throws ClientException
-     * @throws DataException
-     * @throws NotFoundException
      */
     private function token(): TokenData
     {
