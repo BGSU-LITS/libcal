@@ -43,15 +43,18 @@ final class PayloadReserveSpaceData extends Data
      *  properties and unexpected arrays formatted as comma separated strings.
      * @throws DataException
      */
+    #[\Override]
     public function json(): string
     {
         $format = 'Y-m-d\TH:i:sO';
 
+        // @phpstan-ignore arrayFilter.strict
         $data = \array_filter((array) $this);
         $data['start'] = $this->start->format($format);
         $data['bookings'] = [];
 
         foreach ($this->bookings as $item => $booking) {
+            // @phpstan-ignore arrayFilter.strict
             $data['bookings'][$item] = \array_filter((array) $booking);
             $data['bookings'][$item]['to'] = $booking->to->format($format);
         }

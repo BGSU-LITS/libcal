@@ -34,6 +34,7 @@ final class CategorySpaceData extends Data
      *  making the items property always hold objects.
      * @throws DataException
      */
+    #[\Override]
     protected static function decodeJson(string $data)
     {
         /** @var object|mixed[]|null $decoded */

@@ -1,12 +1,12 @@
 {
     "require-dev": {
-        "phpstan/extension-installer": "^1.0",
-        "phpstan/phpstan": "^1.2.0",
-        "phpstan/phpstan-deprecation-rules": "^1.0.0",
-        "phpstan/phpstan-phpunit": "^1.0.0",
-        "phpstan/phpstan-strict-rules": "^1.1.0",
-        "thecodingmachine/phpstan-safe-rule": "^1.1.0",
-        "thecodingmachine/phpstan-strict-rules": "^1.0.0"
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.4",
+        "phpstan/phpstan-deprecation-rules": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.1",
+        "phpstan/phpstan-strict-rules": "^2.1",
+        "thecodingmachine/phpstan-safe-rule": "^1.5",
+        "kcs/phpstan-strict-rules": "^2.1"
     },
     "config": {
         "allow-plugins": {

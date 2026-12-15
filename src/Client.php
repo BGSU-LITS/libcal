@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Lits\LibCal;
 
+use Lits\LibCal\Action\HoursAction;
 use Lits\LibCal\Action\SpaceAction;
 use Lits\LibCal\Data\TokenData;
 use Lits\LibCal\Exception\ClientException;
@@ -183,6 +184,17 @@ final class Client
     }
 
     /**
+     * Retrieve action for LibCal Hours API.
+     *
+     * @param int|int[] $id The id of the location to retrieve.
+     * @return HoursAction Hours lookup action.
+     */
+    public function hours($id): HoursAction
+    {
+        return new HoursAction($this, $id);
+    }
+
+    /**
      * Get any memoized value from cache or memory.
      *
      * @param string $key The key of the value to retrieve.
@@ -351,8 +363,6 @@ final class Client
      *
      * @return TokenData Access Token data from LibCal API.
      * @throws ClientException
-     * @throws DataException
-     * @throws NotFoundException
      */
     private function token(): TokenData
     {

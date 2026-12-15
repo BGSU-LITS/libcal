@@ -1,5 +1,5 @@
 {
     "require-dev": {
-        "overtrue/phplint": "^3"
+        "overtrue/phplint": "<9.8"
     }
 }
